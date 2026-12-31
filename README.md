@@ -26,7 +26,7 @@
 ### Scientific tools & Applications
 
 - **IGV-Snapshots-WASM**: A web app to generate IGV screenshots in batch. It is powered by WebAssembly, so you can use IGV and samtools without installing anything.
-  - Tech Stack: **`WebAssembly`** **`Javascript`** **`React`** |  [Code](https://github.com/maurya-anand/igv-snapshot-wasm) | [Demo](https://github.com/maurya-anand/igv-snapshot-wasm)
+  - Tech Stack: **`WebAssembly`** **`Javascript`** **`React`** |  [Demo](https://anandmaurya.com/igv-snapshot-wasm/)
 
 - **SnapVar**: A web application for visualization of human genetic variants in protein-domain and transcript context.
   - Tech Stack: **`Python Django`** **`Javascript`** **`D3.js`** | [Demo](https://snapvar.onrender.com "Hosted on Render free tier, it may take ~60s to wake up on first load.") <sup>(Hosted on Render free tier, it may take ~30s to wake up on first load)</sup>
